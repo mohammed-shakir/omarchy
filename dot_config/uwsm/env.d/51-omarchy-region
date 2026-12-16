@@ -1,0 +1,6 @@
+# How dates, times, numbers and units are written, set by omarchy-region-formats (Setup > Region > Formats).
+export LC_TIME=sv_SE.UTF-8
+export LC_NUMERIC=sv_SE.UTF-8
+export LC_MONETARY=sv_SE.UTF-8
+export LC_MEASUREMENT=sv_SE.UTF-8
+export LC_PAPER=sv_SE.UTF-8

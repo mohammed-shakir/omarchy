@@ -57,8 +57,8 @@
 -- Tight gaps and thin borders.
 hl.config({
   general = {
+    border_size = 1,
     gaps_in = 2,
     gaps_out = 3,
-    border_size = 1,
   },
 })
